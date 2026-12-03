@@ -1,0 +1,79 @@
+{
+  "config": {
+    "seed": 42,
+    "components": 16,
+    "covariance": "diag",
+    "covariance_floor": 0.0001,
+    "iterations": 35,
+    "tolerance": 0.0001,
+    "relevance": 4.0,
+    "max_background_frames": 400000,
+    "bootstrap_draws": 1000,
+    "noise_db": [
+      30,
+      20,
+      10,
+      5,
+      0
+    ],
+    "features": {
+      "sr": 16000,
+      "win_ms": 25,
+      "hop_ms": 10,
+      "n_fft": 512,
+      "n_mels": 32,
+      "n_ceps": 12,
+      "f_min": 60,
+      "f_max": 7600,
+      "bin_floor_db": 55,
+      "vad_db": 30,
+      "min_speech_frames": 15,
+      "use_delta": true,
+      "use_ddelta": true,
+      "apply_vad": true,
+      "apply_cmvn": true
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "torchaudio": "2.11.1+cpu",
+    "numpy": "2.3.5",
+    "device": "cpu",
+    "threads": 2
+  },
+  "training_seconds": 2.2465571660000023,
+  "elapsed_seconds": 3.3203853889999664,
+  "trial_count": 1824,
+  "verification_recordings": 456,
+  "claimed_speakers": 97,
+  "clean_threshold": -1.5143104791641235,
+  "ubm_fingerprint": "ddb4734886987aa0cecc9d166a8768f963330b3caf7d00d0d019839685d600a2",
+  "results": [
+    {
+      "condition": "clean",
+      "enrollment_clips": 3,
+      "eer": 0.08163265306122447,
+      "auc": 0.9727097227097227,
+      "threshold": -1.5143104791641235,
+      "eer_ci": [
+        0.048309361093452005,
+        0.1271205025275052
+      ],
+      "delta_vs_clean_ci": [
+        0.0,
+        0.0
+      ],
+      "valid_draws": 1000,
+      "requested_draws": 1000,
+      "delta_eer_vs_clean": 0.0,
+      "relative_eer_change": 0.0,
+      "far_at_clean_threshold": 0.08169533169533169,
+      "frr_at_clean_threshold": 0.08163265306122448,
+      "genuine_mean": -0.014042217284440994,
+      "genuine_sd": 1.4226644039154053,
+      "impostor_mean": -2.5622799396514893,
+      "impostor_sd": 0.7885338068008423
+    }
+  ]
+}

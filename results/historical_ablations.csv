@@ -1,0 +1,22 @@
+sweep,setting,eer_pct,notebook_cell
+Mixture components,16,10.20,20
+Mixture components,32,10.20,20
+Mixture components,64,12.76,20
+Mixture components,128,13.27,20
+Mixture components,256,13.78,20
+MAP relevance,4,8.91,20
+MAP relevance,8,9.18,20
+MAP relevance,16,10.20,20
+MAP relevance,32,11.22,20
+Covariance,Spherical,13.70,20
+Covariance,Diagonal,10.20,20
+Covariance,Tied,7.14,20
+Covariance,Full,8.67,20
+Enrollment prefix,1 clip,23.47,20
+Enrollment prefix,2 clips,12.76,20
+Enrollment prefix,3 clips,8.91,20
+Feature dimension,48D,8.67,20
+Feature dimension,96D,7.86,20
+Feature dimension,144D,8.91,20
+Score normalization,Raw LLR,8.91,20
+Score normalization,S-Norm,8.67,20
